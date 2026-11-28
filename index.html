@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON | Guia de Estudos</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1>JSON</h1>
+    <p>Entenda os principais conceitos e funcionalidades</p>
+    <nav>
+        <a href="#syntax">JSON Syntax</a>
+        <a href="#values">JSON Values</a>
+        <a href="#parse">JSON Parse</a>
+        <a href="#stringify">JSON Stringify</a>
+    </nav>
+</header>
+
+<main>
+   <section id="inicio">
+    <h2>O que é JSON?</h2>
+
+    <p>
+        JSON (JavaScript Object Notation) é um formato
+        utilizado para armazenar e transmitir dados de
+        maneira organizada e simples. Ele permite que
+        diferentes sistemas compartilhem informações,
+        facilitando a comunicação entre aplicações.
+    </p>
+
+    <p>
+        Apesar de ter surgido a partir da linguagem
+        JavaScript, o JSON pode ser utilizado com várias
+        linguagens de programação, como Python, Java e C#.
+    </p>
+
+    <h3>Para que serve o JSON?</h3>
+
+    <p>
+        O JSON é muito utilizado na troca de informações
+        entre sites, aplicativos e servidores. Por exemplo,
+        quando um aplicativo consulta informações de um
+        servidor, os dados podem ser enviados no formato JSON.
+    </p>
+
+    <h3>Exemplo de JSON:</h3>
+
+    <pre><code>{
+    "nome": "Julia",
+    "curso": "Informática",
+    "ativo": true
+}</code></pre>
+
+    <p>
+        Nesse exemplo, o JSON armazena informações de uma
+        pessoa utilizando pares de chave e valor.
+    </p>
+</section>
+
+    <section id="syntax">
+        <h2>01. JSON Syntax</h2>
+        <p> JSON Syntax é o conjunto de regras que define
+        como os dados devem ser escritos no formato JSON.
+        Essas regras permitem que os dados sejam organizados
+        e interpretados corretamente.</p>
+
+         <h3>Principais regras:</h3>
+
+    <ul>
+        <li>Os dados são organizados em pares de chave e valor.</li>
+        <li>As chaves e os textos devem utilizar aspas duplas.</li>
+        <li>Os dois-pontos (:) separam a chave do valor.</li>
+        <li>As vírgulas (,) separam os elementos.</li>
+        <li>As chaves ({ }) representam objetos.</li>
+        <li>Os colchetes ([ ]) representam arrays.</li>
+    </ul>
+
+    <h3>Exemplo de estrutura JSON:</h3>
+
+    <pre><code>{
+    "nome": "Julia",
+    "idade": 16,
+    "curso": "Tecnologia"
+     }</code></pre>
+
+    <p>
+        Nesse exemplo, temos um objeto com três informações:
+        nome, idade e curso. Cada informação possui uma
+        chave e um valor correspondente.
+    </p>
+    </section>
+
+   
+<section id="values">
+    <h2>02. JSON Values</h2>
+
+    <p>
+        JSON Values são os tipos de valores que podem ser
+        utilizados para representar informações dentro de
+        uma estrutura JSON.
+    </p>
+
+    <h3>Tipos de valores:</h3>
+
+    <ul>
+        <li><strong>String:</strong> representa textos.</li>
+        <li><strong>Number:</strong> representa números inteiros ou decimais.</li>
+        <li><strong>Boolean:</strong> representa verdadeiro (true) ou falso (false).</li>
+        <li><strong>Null:</strong> representa a ausência de um valor.</li>
+        <li><strong>Object:</strong> agrupa informações em pares de chave e valor.</li>
+        <li><strong>Array:</strong> armazena uma lista organizada de valores.</li>
+    </ul>
+
+    <h3>Exemplo de valores JSON:</h3>
+
+    <pre><code>{
+    "nome": "Julia",
+    "idade": 16,
+    "altura": 1.65,
+    "estudante": true,
+    "telefone": null,
+    "curso": {
+        "nome": "Informática",
+        "periodo": "Manhã"
+    },
+    "materias": ["HTML", "CSS", "JavaScript"]
+}</code></pre>
+
+    <p>
+        Nesse exemplo, podemos observar diferentes tipos
+        de valores utilizados em uma mesma estrutura JSON.
+    </p>
+
+</section>
+
+
+    <section id="parse">
+        <h2>03. JSON Parse</h2>
+        <p> JSON.parse() é uma função do JavaScript utilizada
+        para transformar um texto no formato JSON em um
+        objeto ou outro valor JavaScript.</p>
+
+         <h3>Exemplo de código:</h3>
+
+    <pre><code>let texto = '{"nome":"Ana","idade":17}';
+
+let resultado = JSON.parse(texto);</code></pre>
+
+    <p>
+        Nesse exemplo, o texto JSON é convertido em um
+        objeto JavaScript, permitindo acessar suas informações.
+    </p>
+
+    <h3>Experimente o JSON Parse:</h3>
+
+    <p>Digite um texto JSON no campo abaixo:</p>
+
+    <textarea id="entrada-parse">{
+    "nome": "Ana",
+    "idade": 17
+     }</textarea>
+
+    <button id="botao-parse">Converter texto</button>
+
+    <pre id="resultado-parse">O resultado aparecerá aqui.</pre>
+    </section>
+
+    <section id="stringify">
+        <h2>04. JSON Stringify</h2>
+        <p>  JSON.stringify() é uma função do JavaScript utilizada
+        para transformar um objeto ou outro valor JavaScript
+        em uma string no formato JSON.</p>
+
+         <h3>Exemplo de código:</h3>
+
+    <pre><code>let pessoa = {
+    nome: "Ana",
+    idade: 17
+};
+
+let texto = JSON.stringify(pessoa);</code></pre>
+
+    <p>
+        Nesse exemplo, o objeto JavaScript é convertido
+        em um texto JSON.
+    </p>
+
+    <h3>Experimente o JSON Stringify:</h3>
+
+    <label for="nome-pessoa">Nome:</label>
+    <input type="text" id="nome-pessoa" value="Ana">
+
+    <label for="idade-pessoa">Idade:</label>
+    <input type="number" id="idade-pessoa" value="17">
+
+    <button id="botao-stringify">Gerar JSON</button>
+
+    <pre id="resultado-stringify">O resultado aparecerá aqui.</pre>
+    </section>
+    
+    <section id="referencias">
+        <h2>Referências</h2>
+        <p> Para desenvolver este conteúdo, foram utilizadas
+        as seguintes fontes de pesquisa:</p>
+       
+    <ul>
+        <li>
+            <a href="https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Scripting/JSON">
+                MDN Web Docs. Trabalhando com JSON
+            </a>  
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON"
+            target="_blank">
+                MDN Web Docs - JSON
+            </a>
+        </li>
+
+        <li>
+            <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse"
+            target="_blank">
+                MDN Web Docs - JSON.parse()
+            </a>
+        </li>
+
+        <li>
+            <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify"
+            target="_blank">
+                MDN Web Docs - JSON.stringify()
+            </a>
+        </li>
+    </ul> 
+    </section>
+
+</main>
+
+<footer>
+    <p>Atividade Prática Individual | JSON</p>
+</footer>
+
+    <script src="script.js"></script> //coneção com o JavaScript
+</body>
+</html>

@@ -1,0 +1,212 @@
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth ;
+}
+
+body {
+    background-color: #0b1120 ;
+    color: #e5e7eb;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+
+header {
+    background-color: #111c30;
+    padding: 35px 20px;
+    text-align: center;
+    border-bottom: 1px solid #263b5b;
+}
+
+header h1 {
+    color: #4c9aff;
+    font-size: 42px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #aab8cc;
+    margin-bottom: 25px;
+}
+
+/* Menu */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: #e5e7eb;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+nav a:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* Conteúdo principal */
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: #111C30;
+    padding: 30px;
+    margin-bottom: 25px;
+    border: 1px solid #263B5B;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+section:hover {
+    border-color: #4C9AFF;
+}
+
+section h2 {
+    color: #4C9AFF;
+    margin-bottom: 15px;
+}
+
+section p {
+    color: #C1CAD8;
+}
+
+/* Rodapé */
+
+footer {
+    background-color: #111C30;
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #263B5B;
+    color: #8292AA;
+}
+
+/* Adaptação para celulares */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    main {
+        margin: 20px auto;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
+
+/* Listas */
+
+section ul {
+    padding-left: 25px;
+    margin: 15px 0;
+}
+
+section li {
+    color: #C1CAD8;
+    margin-bottom: 10px;
+}
+
+/* Exemplos de código */
+
+section pre {
+    background-color: #080E1A;
+    border: 1px solid #263B5B;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px 0;
+    overflow-x: auto;
+}
+
+section code {
+    color: #8FC5FF;
+    font-family: Consolas, monospace;
+    font-size: 14px;
+}
+
+section h3 {
+    color: #FFFFFF;
+    margin-top: 22px;
+    margin-bottom: 10px;
+}
+
+
+/* Campos de demonstração */
+
+section textarea,
+section input {
+    width: 100%;
+    background-color: #080E1A;
+    color: #8FC5FF;
+    border: 1px solid #263B5B;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 10px 0 15px;
+    font-family: Consolas, monospace;
+    font-size: 14px;
+}
+
+section textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+section label {
+    display: block;
+    color: #E5E7EB;
+    margin-top: 10px;
+}
+
+/* Botões */
+
+section button {
+    background-color: #2563EB;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+section button:hover {
+    background-color: #3B82F6;
+}
+
+
+/* Links das referências */
+
+section a {
+    color: #4C9AFF;
+    text-decoration: none;
+}
+
+section a:hover {
+    color: #8FC5FF;
+    text-decoration: underline;
+}
